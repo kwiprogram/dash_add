@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="w-full h-full flex ">
+        <aside class="w-[20%] h-screen bg-blue-800 flex flex-col items-center">
+            <h1 class="mt-2 font-bold text-3xl text-white">ADDBOOK SYSTEM</h1>
+            <div class="w-full h-full flex flex-col gap-2 items-center mt-4">
+                <a href="index.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-chalkboard-user"></i> Teacher</a>
+                <a href="student.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-user-graduate"></i> Student</a>
+                <a href="class.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-school"></i> Class</a>
+                <a href="course.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-book-open"></i> Course</a>
+                <a href="setting.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-gear"></i> Setting</a>
+            </div>
+        </aside>
+        <section class="w-[80%] bg-white h-full flex justify-center items-center">
+            <div class="box w-[350px] h-[280px] bg-blue-700 rounded-md  flex justify-center items-center flex-col gap-3 mt-40">
+                <h1 class="text-4xl text-white">Exit dashboard</h1>
+                <button class="text-[18px] bg-red-600 py-2 px-10 rounded-lg text-white cursor-pointer hover:bg-blue-900"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

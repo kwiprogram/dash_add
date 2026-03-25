@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="w-full h-full flex ">
+        <aside class="w-[20%] fixed h-screen bg-blue-800 flex flex-col items-center">
+            <h1 class="mt-2 font-bold text-3xl text-white">ADDBOOK SYSTEM</h1>
+            <div class="w-full h-full flex flex-col gap-2 items-center mt-4">
+                <a href="index.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-chalkboard-user"></i> Teacher</a>
+                <a href="student.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-user-graduate"></i> Student</a>
+                <a href="class.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-school"></i> Class</a>
+                <a href="course.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-book-open"></i> Course</a>
+                <a href="setting.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-gear"></i> Setting</a>
+            </div>
+        </aside>
+        <section class="w-[80%] ml-[20%] overflow-y-auto p-5 bg-white h-full flex flex-col justify-center items-center">
+            <h2 class="py-5 font-bold text-3xl">បញ្ជើឈ្មោះសិស្ស</h2>
+            <div class="w-full flex justify-end">
+                <button class="bg-black rounded-md hover:bg-gray-900 cursor-pointer py-2 px-10 text-white mb-2">+add New Student</button>
+            </div>
+            <table class="w-full h-full text-center">
+                <thead class="bg-sky-300">
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Gender</th>
+                        <th>Course</th>
+                        <th>Time</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbodyn class="">
+                    <tr>
+                        <td>1001</td>
+                        <td>ចាន់ វឌ្ឈនា</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1002</td>
+                        <td>សុខ ដារ៉ា</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1003</td>
+                        <td>ចាន់ថា សុភ័ក្ត្រ</td>
+                        <td>ស្រី</td>
+                        <td>Ms. Office</td>
+                        <td>8AM - 9AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1004</td>
+                        <td>រតនា សុផល</td>
+                        <td>ប្រុស</td>
+                        <td>C/C++</td>
+                        <td>8AM - 9AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1005</td>
+                        <td>ហេង វិសាល</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1006</td>
+                        <td>ឡេង ស្រីនាង</td>
+                        <td>ស្រី</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>1007</td>
+                        <td>ពៅ សុភា</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1008</td>
+                        <td>គង់ សុវណ្ណារ៉ា</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1009</td>
+                        <td>សួន ស្រីលីន</td>
+                        <td>ស្រី</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1010</td>
+                        <td>ស្រី លីណា</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1011</td>
+                        <td>នីតា ចាន់ថា</td>
+                        <td>ស្រី</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1012</td>
+                        <td>គន្ធា វណ្ណ</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1013</td>
+                        <td>រ៉ានី ស្រីនាង</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1014</td>
+                        <td>សុធា បូរី</td>
+                        <td>ស្រី</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1015</td>
+                        <td>មុនី សុភារា</td>
+                        <td>ស្រី</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1016</td>
+                        <td>វិបុល គឹមសាន</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>7AM - 8AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1017</td>
+                        <td>លីណា ស្រី</td>
+                        <td>ស្រី</td>
+                        <td>Ms. Office</td>
+                        <td>9AM - 10AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1018</td>
+                        <td>បូរី វិជ្ជា</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>10AM - 11AM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1019</td>
+                        <td>ពិសិដ្ឋ ដារ៉ា</td>
+                        <td>ប្រុស</td>
+                        <td>Ms. Office</td>
+                        <td>11AM - 12PM</td>
+                        <td class="py-2">
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-orange-500 bg-orange-400">Edit</button>
+                            <button class="font-bold rounded-md py-2 px-8 text-white cursor-pointer hover:bg-red-500 bg-red-600">Delete</button>
+                        </td>
+                    </tr>
+                </tbodyn>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

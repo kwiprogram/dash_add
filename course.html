@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="w-full h-full flex ralative">
+        <aside class="w-[20%] h-screen bg-blue-800 flex flex-col items-center fixed top-0 left-0">
+            <h1 class="mt-2 font-bold text-3xl text-white">ADDBOOK SYSTEM</h1>
+            <div class="w-full h-full flex flex-col gap-2 items-center mt-4">
+                <a href="index.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-chalkboard-user"></i> Teacher</a>
+                <a href="student.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-user-graduate"></i> Student</a>
+                <a href="class.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-school"></i> Class</a>
+                <a href="course.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white text-[18px] cursor-pointer"><i class="fa-solid fa-book-open"></i> Course</a>
+                <a href="setting.html" class="btn text-center w-56 bg-blue-950 py-2 rounded-md text-white cursor-pointer text-[18px]"><i class="fa-solid fa-gear"></i> Setting</a>
+            </div>
+        </aside>
+        <section class="w-[80%] bg-white h-full scroll overflow-y-auto ml-[20%]">
+            <div class="w-full h-full">
+                <h1 class="text-4xl underline font-bold text-center mt-4">វគ្គសិក្សា</h1>
+            </div>
+            <div class="mt-2 p-2 grid grid-cols-3 place-items-center gap-4">
+                <div class="box-card w-[350px] h-[400px] border p-2 rounded-md overflow-hidden">
+                    <div class="image w-full h-[80%]">
+                        <img class="w-full h-full" src="Image/office.png" alt="">
+                    </div>
+                    <div class="content w-full h-[20%]">
+                        <h2 class="text-center p-2 text-3xl">ថ្នាក់ការិយាល័យ</h2>
+                    </div>
+                </div>
+                <div class="box-card w-[350px] h-[400px] border p-2 rounded-md overflow-hidden">
+                    <div class="image w-full h-[80%]">
+                        <img class="w-full h-full" src="Image/design.png" alt="">
+                    </div>
+                    <div class="content w-full h-[20%]">
+                        <h2 class="text-center p-2 text-3xl">ថ្នាក់ឯកទេសឌីហ្សាញ</h2>
+                    </div>
+                </div>
+                <div class="box-card w-[350px] h-[400px] border p-2 rounded-md overflow-hidden">
+                    <div class="image w-full h-[80%]">
+                        <img class="w-full h-full" src="Image/program.png" alt="">
+                    </div>
+                    <div class="content w-full h-[20%]">
+                        <h2 class="text-center p-2 text-3xl">ថ្នាក់បង្កើតកម្មវិធី</h2>
+                    </div>
+                </div>
+                <div class="box-card w-[350px] h-[400px] border p-2 rounded-md overflow-hidden">
+                    <div class="image w-full h-[80%]">
+                        <img class="w-full h-full" src="Image/uxui.png" alt="">
+                    </div>
+                    <div class="content w-full h-[20%]">
+                        <h2 class="text-center p-2 text-3xl">ថ្នាក់ UXUI</h2>
+                    </div>
+                </div>
+                <div class="box-card w-[350px] h-[400px] border p-2 rounded-md overflow-hidden">
+                    <div class="image w-full h-[80%]">
+                        <img class="w-full h-full" src="Image/frontend.png" alt="">
+                    </div>
+                    <div class="content w-full h-[20%]">
+                        <h2 class="text-center p-2 text-3xl">ថ្នាក់ Web Front-end</h2>
+                    </div>
+                </div>
+                <div class="box-card w-[350px] h-[400px] border p-2 rounded-md overflow-hidden">
+                    <div class="image w-full h-[80%]">
+                        <img class="w-full h-full" src="Image/backend.png" alt="">
+                    </div>
+                    <div class="content w-full h-[20%]">
+                        <h2 class="text-center p-2 text-3xl">ថ្នាក់ Web Back-end</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
